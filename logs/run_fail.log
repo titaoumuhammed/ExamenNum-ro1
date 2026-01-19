@@ -1,0 +1,8 @@
+[2026-01-16 09:32:10] INFO: Starting automated test run...
+[2026-01-16 09:32:12] INFO: Loading test cases from /tests/login_test.py
+[2026-01-16 09:32:15] INFO: Running test: test_login_valid_user
+[2026-01-16 09:32:16] PASS: Login successful with valid credentials
+[2026-01-16 09:32:18] INFO: Running test: test_login_invalid_password
+[2026-01-16 09:32:20] FAIL: Expected 'Invalid password' message not found
+[2026-01-16 09:32:21] ERROR: Screenshot saved at /screenshots/error_20260116.png
+[2026-01-16 09:32:22] INFO: Test run completed with 1 failure.

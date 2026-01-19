@@ -1,0 +1,7 @@
+[2026-01-17 10:05:00] INFO: Starting automated test run...
+[2026-01-17 10:05:02] INFO: Loading test cases from /tests/login_test.py
+[2026-01-17 10:05:04] INFO: Running test: test_login_valid_user
+[2026-01-17 10:05:05] PASS: Login successful with valid credentials
+[2026-01-17 10:05:07] INFO: Running test: test_login_invalid_password
+[2026-01-17 10:05:08] PASS: Proper error message displayed for invalid password
+[2026-01-17 10:05:09] INFO: All tests passed successfully (2/2)

@@ -1,0 +1,8 @@
+Date: 2026-01-15 18:40
+Total tests: 5
+Passed: 4
+Failed: 1
+Duration: 00:01:45
+
+Failed tests:
+ - test_checkout_empty_cart (AssertionError)
